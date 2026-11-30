@@ -7,8 +7,8 @@
     <description><![CDATA[YOGATE - Meditaciones - Episodios de yoga y bienestar]]></description>
     <language>es</language>
     <copyright>Copyright 2026 YOGATE</copyright>
-    <lastBuildDate>Mon, 09 Nov 2026 11:04:04 +0000</lastBuildDate>
-    <pubDate>Mon, 09 Nov 2026 11:04:04 +0000</pubDate>
+    <lastBuildDate>Mon, 30 Nov 2026 13:33:51 +0000</lastBuildDate>
+    <pubDate>Mon, 30 Nov 2026 13:33:51 +0000</pubDate>
     <managingEditor>martazavila@gmail.com (YOGATE)</managingEditor>
     <webMaster>martazavila@gmail.com (YOGATE)</webMaster>
     <itunes:author><![CDATA[YOGATE]]></itunes:author>
@@ -1115,6 +1115,26 @@ Yogate
       <enclosure url="https://yogate.es/Podcast/meditacion_para_dejar_el_dia_fuera_de_tu_descanso.mp3" length="21623403" type="audio/mpeg" />
       <guid isPermaLink="false">https://yogate.es/Podcast/meditacion_para_dejar_el_dia_fuera_de_tu_descanso.mp3</guid>
       <podcast:guid>https://yogate.es/Podcast/meditacion_para_dejar_el_dia_fuera_de_tu_descanso.mp3</podcast:guid>
+    </item>
+    <item>
+      <title><![CDATA[Meditación Especial Diciembre 'Soltar' 1/4]]></title>
+      <description><![CDATA[Este último mes del año, hemos preparado un pack de meditaciones semanales 'Especial diciembre' con el que trabajar(te) y enfocar tu energía a terminar el año.
+
+🎧 Empieza por 'Soltar'. Primero tenemos que dejar ir lo que ya no queremos llevar con nosotros.
+
+🔗 Puedes suscribirte en nuestro canal de YouTube, Spotify o iVoox para recibir meditaciones de manera semanal y encontrar tu pequeña pausa del día. 
+
+Gracias por apoyar este contenido y compartirlo. 
+
+Yogate
+Respira · Observa · Siente
+
+#yogate #martazenner #meditacionguiada #meditaciondiciembre #diciembre #meditarencasa #meditaciongratuita #meditar #vivirconsciente #soltar #meditacionsemanal]]></description>
+      <pubDate>Mon, 30 Nov 2026 14:33:49 +0000</pubDate>
+      <link>https://www.youtube.com/watch?v=yM9YJSu3GLU</link>
+      <enclosure url="https://yogate.es/Podcast/meditacion_especial_diciembre_soltar_1_4.mp3" length="21054770" type="audio/mpeg" />
+      <guid isPermaLink="false">https://yogate.es/Podcast/meditacion_especial_diciembre_soltar_1_4.mp3</guid>
+      <podcast:guid>https://yogate.es/Podcast/meditacion_especial_diciembre_soltar_1_4.mp3</podcast:guid>
     </item>
   </channel>
 </rss>
