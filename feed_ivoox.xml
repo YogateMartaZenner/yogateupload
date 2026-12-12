@@ -7,8 +7,8 @@
     <description><![CDATA[YOGATE - Meditaciones - Episodios de yoga y bienestar]]></description>
     <language>es</language>
     <copyright>Copyright 2026 YOGATE</copyright>
-    <lastBuildDate>Tue, 08 Dec 2026 10:51:51 +0000</lastBuildDate>
-    <pubDate>Tue, 08 Dec 2026 10:51:51 +0000</pubDate>
+    <lastBuildDate>Sat, 12 Dec 2026 16:08:54 +0000</lastBuildDate>
+    <pubDate>Sat, 12 Dec 2026 16:08:54 +0000</pubDate>
     <managingEditor>martazavila@gmail.com (YOGATE)</managingEditor>
     <webMaster>martazavila@gmail.com (YOGATE)</webMaster>
     <itunes:author><![CDATA[YOGATE]]></itunes:author>
@@ -1155,6 +1155,24 @@ Respira · Observa · Siente
       <enclosure url="https://yogate.es/Podcast/meditacion_especial_diciembre_valorar_2_4.mp3" length="23902952" type="audio/mpeg" />
       <guid isPermaLink="false">https://yogate.es/Podcast/meditacion_especial_diciembre_valorar_2_4.mp3</guid>
       <podcast:guid>https://yogate.es/Podcast/meditacion_especial_diciembre_valorar_2_4.mp3</podcast:guid>
+    </item>
+    <item>
+      <title><![CDATA[ Meditación 'Especial diciembre' Agradecer 3/4]]></title>
+      <description><![CDATA[Esta meditación pone el foco en el agradecimiento consciente hacia esas personas que nos han acompañado en alguna parte de este año. Un agradecimiento consciente a las que siguen, las que estuvieron, ya fuera en un momento importante o simplemente, en un espacio cotidiano que te ayudó a que tu día fuera mejor. 
+
+🔗 Puedes suscribirte en nuestro canal de YouTube, Spotify o iVoox para recibir meditaciones de manera semanal y encontrar tu pequeña pausa del día. 
+
+Gracias por apoyar este contenido y compartirlo. 
+
+Yogate
+Respira · Observa · Siente
+
+#yogate #martazenner #meditacionguiada #meditaciondiciembre #diciembre #meditarencasa #meditaciongratuita #meditar #vivirconsciente #soltar #meditacionsemanal #valorar #autoconocimiento #findeaño]]></description>
+      <pubDate>Sat, 12 Dec 2026 17:08:52 +0000</pubDate>
+      <link>https://www.youtube.com/watch?v=p4zYXUD_fTg</link>
+      <enclosure url="https://yogate.es/Podcast/meditacion_especial_diciembre_agradecer_3_4.mp3" length="21672304" type="audio/mpeg" />
+      <guid isPermaLink="false">https://yogate.es/Podcast/meditacion_especial_diciembre_agradecer_3_4.mp3</guid>
+      <podcast:guid>https://yogate.es/Podcast/meditacion_especial_diciembre_agradecer_3_4.mp3</podcast:guid>
     </item>
   </channel>
 </rss>
